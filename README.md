@@ -1,2 +1,2 @@
 # demo
-AN Psixoloji Mərkəzi — Demo səhifəsi + ROI Kalkulyatoru
+SECURITY GROUP — Demo səhifəsi + ROI Kalkulyatoru
